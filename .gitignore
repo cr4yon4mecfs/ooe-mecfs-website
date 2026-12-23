@@ -1,0 +1,25 @@
+# Abhängigkeiten und Builds
+node_modules/
+dist/
+build/
+.astro/
+.next/
+out/
+
+# Vercel
+.vercel/
+
+# Umgebungsvariablen und Geheimnisse
+.env
+.env.*
+!.env.example
+
+# Claude Code (lokale Einstellungen)
+.claude/settings.local.json
+
+# Betriebssystem und Editoren
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
