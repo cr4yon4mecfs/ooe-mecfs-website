@@ -21,7 +21,7 @@ Offen. Entscheidung fällt in `/grill-with-docs`: reines HTML/CSS oder ein Stati
 
 ## Product Purpose
 
-Eine einfache One-Page-Website (plus `/impressum`) zum **OÖ Aktionstag für ME/CFS**: Freitag, 14. Mai 2027, 16–20 Uhr, Hauptplatz Linz, rund um den internationalen ME/CFS-Tag am 12. Mai.
+Eine einfache One-Page-Website (plus `/sponsoring` und `/impressum`) zum **OÖ Aktionstag für ME/CFS**: Freitag, 14. Mai 2027, 16–20 Uhr, Hauptplatz Linz, rund um den internationalen ME/CFS-Tag am 12. Mai.
 
 Hauptziele, in dieser Reihenfolge:
 1. **Sensibilisierung und Awareness** für ME/CFS (Myalgische Enzephalomyelitis/Chronisches Fatigue-Syndrom)
@@ -54,7 +54,7 @@ Beteiligte:
 
 ## Capabilities and Constraints
 
-- Statische One-Page-Website plus `/impressum` (Impressum und Datenschutz). Keine Formulare.
+- Statische One-Page-Website plus `/sponsoring` (Informationen für Sponsoren) und `/impressum` (Impressum und Datenschutz). Keine Formulare.
 - Keine Cookies, kein Tracking, keine Analytics (auch nicht Vercel Analytics/Speed Insights). Dadurch kein Cookie-Banner nötig.
 - Keine externen Einbettungen: keine Google Fonts, kein YouTube, keine Karten, keine Social-Embeds, keine CDNs zur Laufzeit. Ort nur als Text und Link.
 - Texte für Impressum, Datenschutz, Spenden (IBAN) und ME/CFS ändern sich nur nach Freigabe durch Solidarität für ME/CFS.

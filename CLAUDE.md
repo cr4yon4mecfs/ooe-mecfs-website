@@ -11,7 +11,7 @@ Sprache der Website: Deutsch (Österreich), gendern mit Doppelpunkt.
 - Commits mit der anonymen GitHub-Adresse (…@users.noreply.github.com).
 
 ## Harte Regeln
-- Statische One-Page-Website plus Seite /impressum. Keine Formulare.
+- Statische One-Page-Website plus die Seiten /sponsoring und /impressum. Keine Formulare.
 - Keine Cookies, kein localStorage für Tracking, keine Analytics (auch nicht Vercel Analytics/Speed Insights).
 - Keine externen Einbettungen: keine Google Fonts, kein YouTube/Maps/Social-Embed, keine CDNs zur Laufzeit.
   Fonts, Logos, Bilder und QR-Code liegen in public/.
